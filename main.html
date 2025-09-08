@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ob-havo</title>
+<style>
+  body {
+    font-family: "Poppins", sans-serif; /* стильный современный шрифт */
+    background: radial-gradient(circle at center, #0a0a0a 60%, #1a0000 100%); /* глубокий чёрный с намёком на красный */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #fff;
+  }
+
+  .weather-container {
+    text-align: center;
+  }
+
+  .search-box {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .search-box input {
+    padding: 10px 15px;
+    border: 2px solid #ff4d00; /* яркий неон-оранжевый */
+    border-radius: 25px;
+    font-size: 16px;
+    width: 200px;
+    outline: none;
+    background: #111;
+    color: #fff;
+    transition: 0.3s;
+  }
+
+  .search-box input:focus {
+    border-color: #ff6600;
+  }
+
+  .search-box button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #ff6600, #cc0000);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .search-box button:hover {
+    background: linear-gradient(135deg, #ff3300, #990000);
+  }
+
+  .weather-card {
+    background: rgba(20, 0, 0, 0.85);
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(255, 77, 0, 0.171);
+    padding: 30px;
+    text-align: center;
+    width: 300px;
+    backdrop-filter: blur(12px);
+    margin: auto;
+  }
+
+  .weather-card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #ff6600;
+  }
+
+  .weather-card .temp {
+    font-size: 48px;
+    font-weight: bold;
+    color: #ff3300;
+    margin: 10px 0;
+  }
+
+  .weather-card img {
+    width: 100px;
+    margin: 15px 0;
+  }
+
+  .weather-card .desc {
+    font-size: 18px;
+    text-transform: capitalize;
+    color: #ffb380;
+    margin-bottom: 15px;
+  }
+
+  .weather-details {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #fff;
+    margin-top: 20px;
+  }
+
+  .weather-details div {
+    text-align: center;
+  }
+
+  .weather-details span {
+    display: block;
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 5px;
+    color: #ff6600;
+  }
+</style>
+
+  </head>
+  <body>
+    <div class="weather-container">
+      <!-- Qidiruv formasi -->
+      <form class="search-box">
+        <input
+          required
+          class="search"
+          type="text"
+          placeholder="Enter city name..."
+        />
+        <button class="search-btn" type="submit">Search</button>
+      </form>
+
+      <!-- Ob-havo kartasi -->
+      <div class="weather-card">
+        <h2>Toshkent</h2>
+        <div class="temp">28°C</div>
+        <!-- <img src="https://openweathermap.org/img/wn/01d.png" alt="Weather icon"> -->
+        <div class="desc">Sunny</div>
+        <div class="weather-details">
+          <div>
+            Wind
+            <span>12 km/h</span>
+          </div>
+          <div>
+            Humidity
+            <span>60%</span>
+          </div>
+          <div>
+            Pressure
+            <span>1015 hPa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
